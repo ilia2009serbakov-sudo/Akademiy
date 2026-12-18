@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F5F3ED">
+<meta name="description" content="Репетиторский центр «Академия» в Архангельске: подготовка к школе, репетиторы по всем предметам с 1 по 11 класс, ОГЭ, ЕГЭ и олимпиады.">
+<title>Академия — репетиторский центр в Архангельске</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Onest:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F5F3ED;--navy:#202D43;--ink:#343A40;--muted:#68727C;--bluegray:#D9DFE5;--amber:#D39A55;--amber-hover:#C58B45;--white:#fff;--line:rgba(32,45,67,.16);--max:1240px;--gutter:clamp(20px,3.2vw,48px);--ease:200ms ease}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.shell{width:min(calc(100% - 2*var(--gutter)),var(--max));margin-inline:auto}
+header{min-height:82px;border-bottom:1px solid var(--line)}.header-inner{width:min(calc(100% - 2*var(--gutter)),var(--max));min-height:82px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}.brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1.5px solid var(--navy);color:var(--navy);font:800 19px Onest,sans-serif;letter-spacing:-.08em;transform:rotate(-5deg)}.brand-copy{display:grid;gap:2px}.brand-name{font:800 21px/1 Onest,sans-serif;letter-spacing:-.045em;color:var(--navy)}.brand-caption{font-size:10px;color:var(--muted)}
+nav.desktop{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,28px);margin-left:auto}nav.desktop a{font-size:13px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap;transition:color var(--ease)}nav.desktop a:hover{color:#9B6B35}
+.header-actions{display:flex;align-items:center;gap:17px;flex:none}.phone{font-size:13px;font-weight:800;color:var(--navy);text-decoration:none;white-space:nowrap}.header-cta{min-height:43px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;background:var(--navy);border:1px solid var(--navy);border-radius:7px;color:white;text-decoration:none;font-size:13px;font-weight:800;transition:background var(--ease),transform var(--ease)}.header-cta:hover{background:#2C3D59;transform:translateY(-1px)}
+.mobile-actions,.mobile-nav{display:none}.mobile-toggle,.mobile-call{width:43px;height:43px;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--navy)}.mobile-toggle{cursor:pointer}.mobile-toggle svg,.mobile-call svg{width:19px;height:19px}.mobile-call{text-decoration:none}
+.hero{min-height:690px;display:grid;grid-template-columns:minmax(0,.46fr) minmax(0,.54fr);align-items:center;gap:clamp(42px,4.2vw,62px);padding-block:48px 56px}
+.hero-copy{position:relative;z-index:1;padding-block:14px}.eyebrow{display:flex;align-items:center;gap:11px;margin:0 0 27px;color:#667487;font-size:11px;font-weight:800;letter-spacing:.105em;text-transform:uppercase}.eyebrow:before{content:"";width:27px;height:1px;background:var(--amber)}
+h1{max-width:590px;margin:0;color:var(--navy);font:800 clamp(48px,4.55vw,66px)/1.075 Onest,sans-serif;letter-spacing:-.065em}.description{max-width:510px;margin:25px 0 0;color:#4F5963;font-size:17px;line-height:1.65}
+.directions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 0;margin:29px 0 0;padding:0;list-style:none}.directions li{display:inline-flex;align-items:center;color:var(--navy);font-size:13px;line-height:1.5;font-weight:800;white-space:nowrap}.directions li+li:before{content:"";width:4px;height:4px;margin-inline:12px;border-radius:50%;background:var(--amber)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:35px}.button{min-height:55px;padding:0 25px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;text-decoration:none;font-size:14px;font-weight:800;transition:background var(--ease),border-color var(--ease),transform var(--ease)}.primary{background:var(--amber);border:1px solid var(--amber);color:var(--navy)}.primary:hover{background:var(--amber-hover);border-color:var(--amber-hover);transform:translateY(-2px)}.secondary{background:transparent;border:1px solid rgba(32,45,67,.34);color:var(--navy)}.secondary:hover{background:rgba(217,223,229,.48);border-color:var(--navy)}.phone-note{margin:17px 0 0;color:var(--muted);font-size:12px}.phone-note a{color:var(--navy);font-weight:800;text-decoration:none;white-space:nowrap}
+.hero-visual{position:relative;min-width:0;align-self:stretch;display:flex;align-items:center}.photo-placeholder{position:relative;width:100%;aspect-ratio:5/5.65;min-height:540px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,rgba(217,223,229,.76),rgba(232,230,221,.88)),var(--bluegray);border-radius:9px;isolation:isolate}.photo-placeholder:before,.photo-placeholder:after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid rgba(32,45,67,.12);border-radius:50%}.photo-placeholder:before{width:70%;aspect-ratio:1;right:-17%;top:-18%}.photo-placeholder:after{width:56%;aspect-ratio:1;left:-19%;bottom:-23%}.placeholder-inner{width:min(72%,330px);text-align:center;color:var(--navy)}.placeholder-symbol{width:58px;height:58px;margin:0 auto 22px;display:grid;place-items:center;border:1px solid rgba(32,45,67,.32);border-radius:50%}.placeholder-symbol svg{width:23px;height:23px}.placeholder-title{margin:0;font:700 21px/1.3 Onest,sans-serif;letter-spacing:-.035em}.placeholder-note{max-width:280px;margin:10px auto 0;color:#5D6875;font-size:13px;line-height:1.6}.visual-index{position:absolute;left:-20px;bottom:34px;width:64px;height:64px;display:grid;place-items:center;background:var(--amber);color:var(--navy);border-radius:50%;font:800 17px Onest,sans-serif}.visual-caption{position:absolute;right:0;bottom:-29px;color:#7A838C;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.strip{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line);color:#65707B;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.strip-label{color:var(--navy);white-space:nowrap}.strip ul{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 0;margin:0;padding:0;list-style:none}.strip li{white-space:nowrap}.strip li+li:before{content:"/";margin-inline:12px;color:var(--amber)}
+@media(max-width:1120px){.header-inner{gap:16px}nav.desktop{gap:13px}nav.desktop a,.phone{font-size:11px}.header-actions{gap:10px}.hero{gap:36px}h1{font-size:clamp(45px,5vw,58px)}.description{font-size:16px}.directions li{font-size:12px}.directions li+li:before{margin-inline:8px}}
+@media(max-width:900px){header,.header-inner{min-height:74px}nav.desktop{display:none}.header-actions{margin-left:auto}.mobile-actions{display:flex;align-items:center;gap:10px}.mobile-nav{position:absolute;z-index:5;top:74px;left:0;right:0;padding:10px var(--gutter) 20px;background:var(--paper);border-bottom:1px solid var(--line)}.mobile-nav[data-open=true]{display:grid}.mobile-nav a{padding:13px 0;border-bottom:1px solid var(--line);color:var(--navy);font-size:14px;font-weight:800;text-decoration:none}.mobile-nav .mobile-nav-phone{margin-top:10px}.hero{min-height:0;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:27px;padding-block:46px 50px}h1{font-size:clamp(39px,5.2vw,50px)}.eyebrow{margin-bottom:20px;font-size:10px}.description{margin-top:19px;font-size:15px}.directions{margin-top:21px}.directions li{white-space:normal}.actions{gap:9px;margin-top:26px}.button{min-height:51px;padding-inline:17px;font-size:13px}.photo-placeholder{min-height:420px}.visual-index{left:-15px;width:54px;height:54px;font-size:15px}.strip{align-items:flex-start;flex-direction:column;justify-content:center;padding-block:17px;gap:8px}.strip ul{justify-content:flex-start}}
+@media(max-width:680px){.header-inner{gap:12px}.brand{gap:8px}.brand-mark{width:35px;height:35px;font-size:17px}.brand-name{font-size:19px}.brand-caption{font-size:9px}.header-actions{display:none}.mobile-actions{margin-left:auto}.hero{display:flex;flex-direction:column;align-items:stretch;gap:32px;padding-block:39px 42px}.hero-copy{padding:0}.eyebrow{margin-bottom:19px;font-size:10px;letter-spacing:.09em}h1{max-width:560px;font-size:clamp(37px,8.7vw,43px);line-height:1.105;letter-spacing:-.06em}.description{margin-top:18px;font-size:15px;line-height:1.62}.directions{display:grid;gap:9px;margin-top:20px}.directions li{font-size:13px}.directions li+li:before{width:5px;height:5px;margin:0 10px 0 1px}.actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:25px}.button{width:100%;min-height:52px;font-size:14px}.phone-note{margin-top:13px}.photo-placeholder{min-height:0;aspect-ratio:5/4;border-radius:8px}.placeholder-inner{width:min(78%,330px)}.placeholder-title{font-size:19px}.placeholder-note{font-size:12px}.visual-index{left:12px;bottom:12px;width:46px;height:46px;font-size:13px}.visual-caption{right:2px;bottom:-22px;font-size:9px}.strip{min-height:0;padding-block:19px 22px}.strip-label{font-size:10px}.strip ul{gap:7px 0;font-size:10px;letter-spacing:.055em}.strip li+li:before{margin-inline:8px}}
+@media(max-width:380px){:root{--gutter:18px}h1{font-size:36px}.hero{padding-top:34px}.strip ul{font-size:9px}.strip li+li:before{margin-inline:6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Академия — в начало страницы">
+      <span class="brand-mark" aria-hidden="true">А</span>
+      <span class="brand-copy"><span class="brand-name">Академия</span><span class="brand-caption">Репетиторский центр</span></span>
+    </a>
+    <nav class="desktop" aria-label="Основная навигация">
+      <a href="#directions">Подготовка к школе</a><a href="#directions">Репетиторы</a><a href="#directions">ОГЭ и ЕГЭ</a><a href="#directions">Олимпиады</a><a href="https://vk.ru/akademcentr" target="_blank" rel="noopener noreferrer">Контакты</a>
+    </nav>
+    <div class="header-actions"><a class="phone" href="tel:+79116595211">+7 (911) 659-52-11</a><a class="header-cta" href="tel:+79116595211">Записаться</a></div>
+    <div class="mobile-actions">
+      <a class="mobile-call" href="tel:+79116595211" aria-label="Позвонить в Академию"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.05 8.95a16 16 0 0 0 6 6l1.32-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92z"/></svg></a>
+      <button class="mobile-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" data-open="false" hidden>
+    <a href="#directions">Подготовка к школе</a><a href="#directions">Репетиторы</a><a href="#directions">ОГЭ и ЕГЭ</a><a href="#directions">Олимпиады</a><a href="https://vk.ru/akademcentr" target="_blank" rel="noopener noreferrer">Контакты и сообщество VK</a><a class="mobile-nav-phone" href="tel:+79116595211">+7 (911) 659-52-11</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero shell" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Репетиторский центр · Архангельск</p>
+      <h1 id="hero-title">Учёба с пониманием. Подготовка с целью.</h1>
+      <p class="description">Подготовка к школе, занятия по всем предметам с 1 по 11 класс, подготовка к ОГЭ, ЕГЭ и олимпиадам.</p>
+      <ul class="directions" id="directions" aria-label="Основные направления"><li>Подготовка к школе</li><li>Репетиторы 1–11 классов</li><li>ОГЭ, ЕГЭ и олимпиады</li></ul>
+      <div class="actions"><a class="button primary" href="tel:+79116595211">Подобрать занятия</a><a class="button secondary" href="https://vk.ru/akademcentr" target="_blank" rel="noopener noreferrer">Открыть VK</a></div>
+      <p class="phone-note">Можно позвонить напрямую: <a href="tel:+79116595211">+7 (911) 659-52-11</a></p>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-placeholder" role="img" aria-label="Место для фотографии учебного процесса в репетиторском центре Академия">
+        <div class="placeholder-inner"><div class="placeholder-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 20"/></svg></div><p class="placeholder-title">Фотография занятий</p><p class="placeholder-note">Здесь будет реальный кадр ученика и преподавателя во время работы</p></div>
+      </div>
+      <span class="visual-index" aria-hidden="true">А.</span><span class="visual-caption">Образование · Архангельск</span>
+    </div>
+  </section>
+  <div class="strip shell" aria-label="Образовательные направления центра"><span class="strip-label">Направления центра</span><ul><li>Подготовка к школе</li><li>1–11 классы</li><li>ОГЭ и ЕГЭ</li><li>Олимпиады</li></ul></div>
+</main>
+<script>
+(() => {
+  const button = document.querySelector(".mobile-toggle");
+  const menu = document.querySelector("#mobile-nav");
+  if (!button || !menu) return;
+  const close = () => {
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-label", "Открыть меню");
+    menu.dataset.open = "false";
+    menu.hidden = true;
+  };
+  button.addEventListener("click", () => {
+    const open = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!open));
+    button.setAttribute("aria-label", open ? "Открыть меню" : "Закрыть меню");
+    menu.hidden = open;
+    menu.dataset.open = String(!open);
+  });
+  menu.querySelectorAll("a").forEach(link => link.addEventListener("click", close));
+  document.addEventListener("keydown", event => { if (event.key === "Escape") close(); });
+  document.addEventListener("click", event => {
+    if (!menu.hidden && !menu.contains(event.target) && !button.contains(event.target)) close();
+  });
+  window.addEventListener("resize", () => { if (window.innerWidth > 900) close(); });
+})();
+</script>
+</body>
+</html>
